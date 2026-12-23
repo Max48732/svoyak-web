@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d22">
+  <title>Своя игра</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="setup-screen" class="screen">
+    <h1 class="logo">СВОЯ ИГРА</h1>
+
+    <input id="players-input" class="input" value="Игрок 1, Игрок 2, Игрок 3"
+           placeholder="Игроки через запятую (до 8)" autocomplete="off">
+
+    <div class="setup-grid">
+      <select id="timer-select" class="select"></select>
+      <select id="cats-select" class="select"></select>
+      <select id="difficulty-select" class="select"></select>
+      <select id="random-select" class="select"></select>
+      <button id="host-toggle" class="btn panel">С ведущим</button>
+      <button id="table-toggle" class="btn panel">Ходы по очереди</button>
+    </div>
+
+    <div class="chips">
+      <button id="sound-toggle" class="btn panel small">Звук: вкл</button>
+      <button id="final-toggle" class="btn panel small">Финал: вкл</button>
+      <button id="records-btn" class="btn panel small">Рекорды</button>
+    </div>
+
+    <p class="hint">Метки: КОТ — кот в мешке, АУК — аукцион, x2 — двойные очки, БЛИЦ — 3 вопроса, 0? — без риска</p>
+
+    <div class="search-row">
+      <input id="theme-search" class="input" placeholder="Поиск темы..." autocomplete="off">
+      <button id="themes-all" class="btn panel small">Все</button>
+      <button id="themes-none" class="btn panel small">Никто</button>
+    </div>
+    <div id="themes-count" class="hint"></div>
+
+    <div id="themes-list" class="themes-list"></div>
+
+    <div class="start-row">
+      <button id="start-btn" class="btn green big">НАЧАТЬ ИГРУ</button>
+      <button id="continue-btn" class="btn panel">Продолжить</button>
+    </div>
+  </main>
+
+  <main id="game-screen" class="screen hidden">
+    <div id="scores" class="scores"></div>
+    <div id="turn-label" class="turn-label"></div>
+    <div id="board" class="board"></div>
+    <div class="game-actions">
+      <button id="exit-btn" class="btn danger">Завершить игру</button>
+    </div>
+  </main>
+
+  <div id="modal-root"></div>
+
+  <script src="bank.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
