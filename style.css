@@ -46,6 +46,41 @@ body {
   text-shadow: 0 3px 0 rgba(0, 0, 0, 0.45);
 }
 
+/* ---------------------------------------------------------------- снег */
+#snow {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 3;
+}
+.snowflake {
+  position: absolute;
+  top: -8vh;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ffffff 0%, #dbe9ff 55%, rgba(219, 233, 255, 0.65) 100%);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.55);
+  animation: snow-fall linear infinite;
+  will-change: transform;
+}
+.snowflake-char {
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: rgba(235, 244, 255, 0.9);
+  line-height: 1;
+  text-shadow: 0 0 6px rgba(200, 225, 255, 0.6);
+}
+@keyframes snow-fall {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  100% { transform: translate3d(var(--drift, 24px), 116vh, 0) rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #snow { display: none; }
+}
+
 /* ---------------------------------------------------------------- поля */
 .input, .select {
   width: 100%;

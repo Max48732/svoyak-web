@@ -1365,8 +1365,39 @@
     Modal.open("Рекорды", content, { closable: true });
   }
 
+  // ---------------------------------------------------------------- снег
+  function initSnow() {
+    const layer = document.getElementById("snow");
+    if (!layer || layer.children.length) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const total = 34;
+    const chars = 9;
+    for (let i = 0; i < total; i += 1) {
+      const flake = document.createElement("span");
+      const isChar = i < chars;
+      flake.className = "snowflake" + (isChar ? " snowflake-char" : "");
+      const size = isChar ? 12 + Math.random() * 10 : 3 + Math.random() * 5;
+      const duration = 11 + Math.random() * 14;
+      if (isChar) {
+        flake.textContent = "❄";
+        flake.style.fontSize = `${size.toFixed(1)}px`;
+        flake.style.opacity = (0.3 + Math.random() * 0.3).toFixed(2);
+      } else {
+        flake.style.width = `${size.toFixed(1)}px`;
+        flake.style.height = `${size.toFixed(1)}px`;
+        flake.style.opacity = (0.4 + Math.random() * 0.45).toFixed(2);
+      }
+      flake.style.left = `${(Math.random() * 100).toFixed(2)}%`;
+      flake.style.animationDuration = `${duration.toFixed(2)}s`;
+      flake.style.animationDelay = `${(-Math.random() * duration).toFixed(2)}s`;
+      flake.style.setProperty("--drift", `${(Math.random() * 120 - 60).toFixed(0)}px`);
+      layer.appendChild(flake);
+    }
+  }
+
   // ---------------------------------------------------------------- запуск
   document.addEventListener("DOMContentLoaded", () => {
+    initSnow();
     Modal.init(document.getElementById("modal-root"));
     State.load();
     initSetup();
