@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a2a63"/>
+      <stop offset="1" stop-color="#080d22"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#ffcc42" stroke-width="4"/>
+  <g fill="none" stroke="#ffcc42" stroke-width="3" stroke-linecap="round">
+    <path d="M32.0 26.0 L32.0 9.0"/>
+    <path d="M32.0 18.5 L27.8 13.5"/>
+    <path d="M32.0 18.5 L36.2 13.5"/>
+    <path d="M32.0 13.0 L28.8 9.2"/>
+    <path d="M32.0 13.0 L35.2 9.2"/>
+    <path d="M37.2 29.0 L51.9 20.5"/>
+    <path d="M43.7 25.2 L45.9 19.1"/>
+    <path d="M43.7 25.2 L50.1 26.4"/>
+    <path d="M48.5 22.5 L50.2 17.8"/>
+    <path d="M48.5 22.5 L53.4 23.4"/>
+    <path d="M37.2 35.0 L51.9 43.5"/>
+    <path d="M43.7 38.8 L50.1 37.6"/>
+    <path d="M43.7 38.8 L45.9 44.9"/>
+    <path d="M48.5 41.5 L53.4 40.6"/>
+    <path d="M48.5 41.5 L50.2 46.2"/>
+    <path d="M32.0 38.0 L32.0 55.0"/>
+    <path d="M32.0 45.5 L36.2 50.5"/>
+    <path d="M32.0 45.5 L27.8 50.5"/>
+    <path d="M32.0 51.0 L35.2 54.8"/>
+    <path d="M32.0 51.0 L28.8 54.8"/>
+    <path d="M26.8 35.0 L12.1 43.5"/>
+    <path d="M20.3 38.8 L18.1 44.9"/>
+    <path d="M20.3 38.8 L13.9 37.6"/>
+    <path d="M15.5 41.5 L13.8 46.2"/>
+    <path d="M15.5 41.5 L10.6 40.6"/>
+    <path d="M26.8 29.0 L12.1 20.5"/>
+    <path d="M20.3 25.2 L13.9 26.4"/>
+    <path d="M20.3 25.2 L18.1 19.1"/>
+    <path d="M15.5 22.5 L10.6 23.4"/>
+    <path d="M15.5 22.5 L13.8 17.8"/>
+  </g>
+  <circle cx="32" cy="32" r="4.2" fill="#ffffff"/>
+</svg>
